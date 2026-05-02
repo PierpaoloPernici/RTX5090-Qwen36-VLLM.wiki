@@ -40,7 +40,7 @@ Source: <https://github.com/CobraPhil/qwen36-27b-single-5090/tree/master>
 ---
 
 ## Run 2
-This repo (new VLLM)
+This repo (new VLLM, no patches)
 
 ### Warmup (3×)
 
